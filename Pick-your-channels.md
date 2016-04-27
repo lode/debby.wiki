@@ -1,6 +1,11 @@
-# Pick your channels
-
 Debby can communicate via multiple channels. Mostly, you'll only want to setup a single one. But multiple at the same time is not a problem.
+
+- [GitHub](#github)
+- [Trello](#trello)
+- [Slack](#slack)
+- [Email](#email)
+
+---
 
 ## GitHub
 
