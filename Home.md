@@ -1,1 +1,3 @@
-Welcome to the debby wiki!
+Find information on:
+
+- [[Configuring channels|Pick-your-channels]] to notify to
